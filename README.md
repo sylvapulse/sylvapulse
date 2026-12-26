@@ -12,6 +12,8 @@ and I can take a product all the way to the interface.
 <a href="https://www.linkedin.com/in/hsu0201/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square" alt="LinkedIn" /></a>
 <a href="mailto:sylvapulse@gmail.com?subject=Hello%20Shang-Min%2C%20from%20GitHub"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
+`sylvapulse@gmail.com`
+
 </div>
 
 ---
