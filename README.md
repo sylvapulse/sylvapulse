@@ -20,17 +20,7 @@ and I can take a product all the way to the interface.
 
 ## 🚀 Now Building
 
-### SayFolia
-
-**AI makes the first draft. You fine-tune it by hand.**<br />
-讓 AI 先做初稿，再由你親手調整的設計工具。
-
-- **What it makes**: slides, documents, social posts, posters, cards and small games
-- **Behind the scenes**: a local Node.js server handles design files, version history and a trash for deleted work
-- **Export**: PowerPoint, PDF, web pages and video
-- **Built with**: TypeScript, React, Node.js, Vite and Electron
-
-> 🔒 In development, not public yet ｜ 開發中，尚未公開
+> 🔒 Coming soon ｜ 即將上線
 
 ---
 
